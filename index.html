@@ -3,10 +3,20 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Galerie Objectif - Accueil</title>
+    <title>Galerie Objectif | Galerie de photographie contemporaine en ligne</title>
+    <meta name="description" content="Découvrez Galerie Objectif, une galerie de photographie contemporaine en ligne fondée à Nice. Explorez les univers d’Alice Moitié, Isabelle Wenzel, Nena Del Sol et Vuyo Mabheka.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://charlottebrugger4-byte.github.io/galerie-objectif/">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="Galerie Objectif">
+    <meta property="og:title" content="Galerie Objectif | Galerie de photographie contemporaine en ligne">
+    <meta property="og:description" content="Découvrez Galerie Objectif, une galerie de photographie contemporaine en ligne fondée à Nice. Explorez les univers d’Alice Moitié, Isabelle Wenzel, Nena Del Sol et Vuyo Mabheka.">
+    <meta property="og:url" content="https://charlottebrugger4-byte.github.io/galerie-objectif/">
     <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+    <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
 
     <!-- En-tête du site -->
     <header>
@@ -29,7 +39,7 @@
     </nav>
     </header>
 
-    <main>
+    <main id="contenu-principal">
         <!-- Section "En ce moment" / Artistes en vedette -->
         <section>
             <h2 class="section-titre">En ce moment..</h2>
@@ -73,12 +83,12 @@
             
             <form>
                 <div class="form-group">
-                    <label>Votre nom</label>
-                    <input type="text" />
+                    <label for="nom-contact">Votre nom</label>
+                    <input type="text" id="nom-contact" name="nom" autocomplete="name" />
                 </div>
                 <div class="form-group">
-                    <label>Votre e-mail</label>
-                    <input type="email" />
+                    <label for="email-contact">Votre e-mail</label>
+                    <input type="email" id="email-contact" name="email" autocomplete="email" />
                 </div>
                 <button type="submit" class="btn-envoyer">Envoyer</button>
             </form>
