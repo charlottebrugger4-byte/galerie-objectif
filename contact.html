@@ -3,10 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Galerie Objectif - Contact</title>
+  <title>Contact | Galerie Objectif</title>
+    <meta name="description" content="Contactez Galerie Objectif, galerie de photographie contemporaine en ligne basée à Nice. Retrouvez notre adresse e-mail et nos réseaux sociaux.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://charlottebrugger4-byte.github.io/galerie-objectif/contact.html">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="Galerie Objectif">
+    <meta property="og:title" content="Contact | Galerie Objectif">
+    <meta property="og:description" content="Contactez Galerie Objectif, galerie de photographie contemporaine en ligne basée à Nice. Retrouvez notre adresse e-mail et nos réseaux sociaux.">
+    <meta property="og:url" content="https://charlottebrugger4-byte.github.io/galerie-objectif/contact.html">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
 
   <!-- En-tête / Navigation -->
   <header>
@@ -21,15 +31,15 @@
             <li><a href="apropos.html">À propos</a></li>
             <li><a href="artistes.html">Les artistes</a></li>
             <li><a href="oeuvres.html">Les œuvres</a></li>
-            <li><a href="contact.html">Contact</a></li>
+            <li><a href="contact.html" aria-current="page">Contact</a></li>
         </ul>
     </nav>
   </header>
 
   <!-- Section Contact -->
-  <main>
+  <main id="contenu-principal">
     <section class="section-contact">
-      <h2>Nous contacter</h2>
+      <h1>Nous contacter</h1>
       
       <div class="bloc-contact">
         <h3>Email</h3>
@@ -40,10 +50,10 @@
         <h3>La Newsletter Objectif Galerie</h3>
         <form action="#" method="POST">
           <label for="nom">Votre nom</label>
-          <input type="text" id="nom" name="nom" required>
+          <input type="text" id="nom" name="nom" autocomplete="name" required>
 
           <label for="email">Votre e-mail</label>
-          <input type="email" id="email" name="email" required>
+          <input type="email" id="email" name="email" autocomplete="email" required>
 
           <button type="submit">Envoyer</button>
         </form>
