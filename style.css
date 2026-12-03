@@ -643,3 +643,39 @@ header nav > ul > li > a { display: block !important; white-space: nowrap !impor
     .encadre-reseaux { padding: 18px; }
     .encadre-reseaux ul { flex-direction: column; align-items: flex-start; gap: 10px; }
 }
+
+
+/* Accessibilité clavier et repères de navigation (WCAG 2.1) */
+.skip-link {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    z-index: 10000;
+    padding: 10px 14px;
+    background: #1a1a1a;
+    color: #ffffff;
+    border-radius: 4px;
+    transform: translateY(-160%);
+}
+.skip-link:focus {
+    transform: translateY(0);
+    outline: 3px solid #8a5a00;
+    outline-offset: 3px;
+}
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+    outline: 3px solid #6b4c00;
+    outline-offset: 3px;
+}
+input, textarea, select { font: inherit; }
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
