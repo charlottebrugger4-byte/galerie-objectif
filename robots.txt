@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://charlottebrugger4-byte.github.io/galerie-objectif/sitemap.xml
